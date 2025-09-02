@@ -1,0 +1,141 @@
+body{
+    background-color:#fff;  
+}
+
+.logo{
+    border-radius: 50%;
+
+}
+.recipe-name{
+    margin-left: 15px;
+    font-size: 37px;
+    font-family: cursive;
+}
+
+.search ul{
+   height: 50% !important;
+
+}
+.search li{
+   background-color: white !important;
+}
+.search li:hover{
+    background-color: #ffcc99 !important
+}
+
+
+ul a{
+    color: white;
+    padding: 10px 20px !important;
+    border-radius: 20px !important;
+    margin-left: 10px !important;
+    border: 2px solid darkgreen !important ;
+}
+
+.logo-div a{
+    background-color: none !important;
+    color: yellow !important;
+    font-weight: bold !important;
+    cursor: pointer;
+}
+
+
+ .all h2,.all p{
+    color:#222!important;
+}
+
+.span{
+    background-color:yellow;
+}
+
+
+
+ .title{
+     color:#222 !important;
+}
+
+.section1{
+  height: 100vh !important;
+  background-image: url(../images/the-fast-food-meal-in-the-black-background-with-ai-generated-free-photo.jpg);
+  background-position:center;
+  background-size:cover;
+  background-attachment: fixed;
+
+}
+
+input{
+    position: relative !important;
+    border-radius: 25px !important;
+    padding: 10px 20px !important;
+  
+}
+
+.error{
+    border-radius: 25px !important;
+    padding: 10px 20px !important;
+    background-color:#ffcc99 !important ;
+    color:#FF7629 !important;
+    
+}
+
+.logo{
+    width: 70px;
+   height: 50px;
+}
+
+h1{
+  margin-top: 100px !important;
+}
+
+#data img{
+    width: 100% !important;
+    height: 300px !important;
+}
+
+ul{
+    list-style: none;
+}
+
+li{
+    list-style: none;
+}
+
+.scroll{
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background-color:gray;
+  border-radius: 50%;
+  border: none;
+  font-size: 50px;
+  cursor: pointer;
+}
+
+img{
+    cursor: pointer;
+}
+.row{
+    background: dimgray;
+}
+    /* Responsive Navbar Customization */
+    @media (max-width: 991.98px) {
+        .navbar-nav {
+            width: 100% !important;
+            flex-direction: column !important;
+            align-items: flex-start !important;
+            padding-left: 0 !important;
+        }
+        .navbar-nav .nav-item {
+            width: 100%;
+            margin-bottom: 8px;
+        }
+        .navbar-nav .nav-link {
+            width: 100%;
+            padding: 10px 20px !important;
+            border-radius: 20px !important;
+            margin-left: 0 !important;
+            color: #222 !important;
+            background: #fff !important;
+            border: 1px solid #eee !important;
+        }
+    }
